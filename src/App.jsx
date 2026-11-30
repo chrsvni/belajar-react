@@ -40,6 +40,7 @@ import BoltIcon from '@mui/icons-material/Bolt'
 import ScienceIcon from '@mui/icons-material/Science'
 import IntegrationInstructionsIcon from '@mui/icons-material/IntegrationInstructions'
 import PaletteIcon from '@mui/icons-material/Palette'
+import AccessibilityNewIcon from '@mui/icons-material/AccessibilityNew'
 
 import { darkTheme } from './theme'
 import Materi01 from './Materi/01-komponen-dan-props'
@@ -64,6 +65,7 @@ import Materi19 from './Materi/19-testing'
 import Materi20 from './Materi/20-typescript-react'
 import Materi21 from './Materi/21-tailwind'
 import Materi22 from './Materi/22-custom-hooks'
+import Materi23 from './Materi/23-a11y-seo'
 
 const daftarMateri = [
   {
@@ -307,6 +309,16 @@ const daftarMateri = [
     icon: <ExtensionIcon fontSize="medium" />,
     color: '#8b5cf6',
     component: Materi22,
+  },
+  {
+    id: '23',
+    nama: '23 Accessibility & SEO',
+    judul: 'Accessibility (a11y) dan SEO',
+    deskripsi: 'Membangun aplikasi yang inklusif dan ramah mesin pencari.',
+    tags: ['a11y', 'ARIA', 'SEO', 'Keyboard'],
+    icon: <AccessibilityNewIcon fontSize="medium" />,
+    color: '#0ea5e9',
+    component: Materi23,
   },
 ]
 
