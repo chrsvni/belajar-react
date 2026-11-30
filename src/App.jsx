@@ -63,6 +63,7 @@ import Materi18 from './Materi/18-server-state'
 import Materi19 from './Materi/19-testing'
 import Materi20 from './Materi/20-typescript-react'
 import Materi21 from './Materi/21-tailwind'
+import Materi22 from './Materi/22-custom-hooks'
 
 const daftarMateri = [
   {
@@ -295,6 +296,17 @@ const daftarMateri = [
     icon: <PaletteIcon fontSize="medium" />,
     color: '#06b6d4',
     component: Materi21,
+  },
+  {
+    id: '22',
+    nama: '22 Custom Hooks',
+    judul: 'Custom Hooks',
+    deskripsi:
+      'Membuat hook buatan sendiri untuk memakai ulang logika yang memakai state dan Effect.',
+    tags: ['Custom Hook', 'useEffect', 'Reusable', 'Logika'],
+    icon: <ExtensionIcon fontSize="medium" />,
+    color: '#8b5cf6',
+    component: Materi22,
   },
 ]
 
