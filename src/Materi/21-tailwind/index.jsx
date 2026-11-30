@@ -26,11 +26,6 @@ export default function Materi21() {
         <Typography variant="h6" fontWeight="bold" gutterBottom>
           Praktik: Kartu Profil dengan Tailwind
         </Typography>
-        <Typography variant="body2" color="text.secondary" sx={{ mb: 2 }}>
-          Klik Ikuti di tiap kartu: jumlah pengikut bertambah dan tombol
-          berganti gaya. Perkecil jendela untuk melihat grid berubah dari tiga
-          kolom menjadi satu.
-        </Typography>
         <TailwindDemo />
       </Box>
     </Box>
