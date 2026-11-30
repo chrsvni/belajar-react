@@ -39,6 +39,7 @@ import BuildIcon from '@mui/icons-material/Build'
 import BoltIcon from '@mui/icons-material/Bolt'
 import ScienceIcon from '@mui/icons-material/Science'
 import IntegrationInstructionsIcon from '@mui/icons-material/IntegrationInstructions'
+import PaletteIcon from '@mui/icons-material/Palette'
 
 import { darkTheme } from './theme'
 import Materi01 from './Materi/01-komponen-dan-props'
@@ -61,6 +62,7 @@ import Materi17 from './Materi/17-zustand'
 import Materi18 from './Materi/18-server-state'
 import Materi19 from './Materi/19-testing'
 import Materi20 from './Materi/20-typescript-react'
+import Materi21 from './Materi/21-tailwind'
 
 const daftarMateri = [
   {
@@ -282,6 +284,17 @@ const daftarMateri = [
     icon: <IntegrationInstructionsIcon fontSize="medium" />,
     color: '#3178c6',
     component: Materi20,
+  },
+  {
+    id: '21',
+    nama: '21 Tailwind CSS',
+    judul: 'Styling dengan CSS Framework (Tailwind CSS)',
+    deskripsi:
+      'Menggabungkan React dengan Tailwind CSS tanpa mengganggu tampilan MUI.',
+    tags: ['Tailwind', 'CSS', 'Styling', 'Utility-first'],
+    icon: <PaletteIcon fontSize="medium" />,
+    color: '#06b6d4',
+    component: Materi21,
   },
 ]
 
